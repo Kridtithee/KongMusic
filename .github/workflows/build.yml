@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o MyMusic.zip -d project
+      - run: unzip -o KongMusic.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -19,5 +19,5 @@ jobs:
         working-directory: project
       - uses: actions/upload-artifact@v4
         with:
-          name: MyMusic-apk
+          name: KongMusic-apk
           path: project/app/build/outputs/apk/debug/app-debug.apk
